@@ -1,0 +1,147 @@
+
+================================================================================
+COMPREHENSIVE SPECIFICATION VERIFICATION
+================================================================================
+Verifying 16 router models
+
+
+================================================================================
+Verifying: DeWalt DW625EK
+================================================================================
+✓ DeWalt DW625EK verification complete
+  Citations: 7
+  Preview: **DeWalt DW625EK - VERIFIED SPECIFICATIONS:**  - **Plunge Depth:** 80mm (Source: Multiple UK retailers and product listings confirm the plunge stroke/movement as 80mm[3][4][5].) - **Power:** 2000W (24...
+
+================================================================================
+Verifying: Makita RP2301FCX
+================================================================================
+✓ Makita RP2301FCX verification complete
+  Citations: 8
+  Preview: **Makita RP2301FCX - VERIFIED SPECIFICATIONS:**  - **Plunge Depth:** 70mm (Source: Powertoolworld[1], Toolden[3], Mackay[5], Makita UK datasheet[7]) - **Power:** 2100W (corded, 240V UK version) (Sourc...
+
+================================================================================
+Verifying: Festool OF 1400 EQ-Plus
+================================================================================
+✓ Festool OF 1400 EQ-Plus verification complete
+  Citations: 8
+  Preview: **Festool OF 1400 EQ-Plus - VERIFIED SPECIFICATIONS:**  - **Plunge Depth:** 70 mm (Source: Festool UK retailer and product listings confirm the routing stroke as 70 mm[1][2][3].) - **Power:** 1,400 W ...
+
+================================================================================
+Verifying: HiKOKI M12VE
+================================================================================
+✓ HiKOKI M12VE verification complete
+  Citations: 10
+  Preview: **HiKOKI M12VE - VERIFIED SPECIFICATIONS:**  - **Plunge Depth:** 65mm (Source: Toolden[1], Axminster Tools[2], HiKOKI UK official[7][10]) - **Power:** 2000W (240V UK model) (Source: Toolden[1], DM-Too...
+
+================================================================================
+Verifying: Triton TRA001
+================================================================================
+✓ Triton TRA001 verification complete
+  Citations: 9
+  Preview: **Triton TRA001 - VERIFIED SPECIFICATIONS:**  - **Plunge Depth:** 0–68 mm (Source: Wickes[4], Triton official[7], Traxx Engineering Supplies[9]) - **Power:** 2400 W (Source: Wickes[4], Triton official...
+
+================================================================================
+Verifying: Trend T7EK
+================================================================================
+✓ Trend T7EK verification complete
+  Citations: 9
+  Preview: **Trend T7EK - VERIFIED SPECIFICATIONS:** - **Plunge Depth**: 50mm (Source: [1][2][3]) - **Power**: 2100W (Source: [1][2][3]) - **Speed**: 11,500-28,000 RPM (Source: [3][4][5]) - **UK Price**: UNVERIF...
+
+================================================================================
+Verifying: Trend T10EK
+================================================================================
+✓ Trend T10EK verification complete
+  Citations: 8
+  Preview: **Trend T10EK - VERIFIED SPECIFICATIONS:**  - **Plunge Depth:** 80mm (0-80mm plunge stroke)[1][2][4] - **Power:** 2000W[1][2][3] - **Speed:** 8,000-20,000 RPM (no load speeds)[2][3] - **UK Price:** £2...
+
+================================================================================
+Verifying: Trend T11EK
+================================================================================
+✓ Trend T11EK verification complete
+  Citations: 10
+  Preview: **Trend T11EK - VERIFIED SPECIFICATIONS:**  - **Plunge Depth:** 80mm (Source: ToolTalk[1], PowerToolMate[2], Trend UK[3], Machinery4Wood[4]) - **Power:** 2000W (Source: ToolTalk[1], Trend UK[3], Machi...
+
+================================================================================
+Verifying: Trend T12EK
+================================================================================
+✓ Trend T12EK verification complete
+  Citations: 9
+  Preview: **Trend T12EK - VERIFIED SPECIFICATIONS:**  - **Plunge Depth:** 80mm (Source: Trend official UK site[2], Howdens[1], Powertool World[3]) - **Power:** 2300W, 240V corded (Source: Trend official UK site...
+
+================================================================================
+Verifying: Erbauer ERB380ROU
+================================================================================
+✓ Erbauer ERB380ROU verification complete
+  Citations: 10
+  Preview: **Erbauer ERB380ROU - VERIFIED SPECIFICATIONS:**  - **Plunge Depth:** 50mm (Source: Official product manual, free-instruction-manuals.com)[1] - **Power:** 2100W, 230–240V (Source: Official product man...
+
+================================================================================
+Verifying: Triton MOF001
+================================================================================
+✓ Triton MOF001 verification complete
+  Citations: 8
+  Preview: **Triton MOF001 - VERIFIED SPECIFICATIONS:**  - **Plunge Depth:** 59mm (Source: Triton official website[6], Toolshouse UK[2], Wickes UK[3]) - **Power:** 1400W (Source: Triton official website[4], Tool...
+
+================================================================================
+Verifying: Festool OF 2200 EB-Plus
+================================================================================
+✓ Festool OF 2200 EB-Plus verification complete
+  Citations: 9
+  Preview: **Festool OF 2200 EB-Plus - VERIFIED SPECIFICATIONS:**  - **Plunge Depth:** 80 mm (Source: Axminster Tools[1], Powertoolmate[2], Elsons[3], ITS[5]) - **Power:** 2200 W (corded, 230–240 V UK mains) (So...
+
+================================================================================
+Verifying: Bosch GOF 1600 CE
+================================================================================
+✓ Bosch GOF 1600 CE verification complete
+  Citations: 8
+  Preview: **Bosch GOF 1600 CE - VERIFIED SPECIFICATIONS:**  - **Plunge Depth:** 76mm (Source: [1][3]) - **Power:** 1,600 W (Source: [1][2]) - **Speed:** 10,000-25,000 RPM (Source: [1][4]) - **UK Price:** UNVERI...
+
+================================================================================
+Verifying: Bosch GOF 2000 CE
+================================================================================
+✓ Bosch GOF 2000 CE verification complete
+  Citations: 10
+  Preview: **Bosch GOF 2000 CE - VERIFIED SPECIFICATIONS:**  - **Plunge Depth:** 65mm (Source: [1], [2], [4], [5], [7], [9]) - **Power:** 2000W (corded, 230V UK mains) (Source: [1], [2], [4], [5], [6], [9]) - **...
+
+================================================================================
+Verifying: Milwaukee M18FR12KIT-0P
+================================================================================
+✓ Milwaukee M18FR12KIT-0P verification complete
+  Citations: 10
+  Preview: **Milwaukee M18FR12KIT-0P - VERIFIED SPECIFICATIONS:**  - **Plunge Depth:** 60mm (Source: Toolden[1], Toolforce[4], Howe Tools[10]) - **Power:** 18V (cordless, Li-ion) (Source: Toolden[1], Data Powert...
+
+================================================================================
+Verifying: Metabo OFV 18 LTX BL 12
+================================================================================
+✓ Metabo OFV 18 LTX BL 12 verification complete
+  Citations: 6
+  Preview: **Metabo OFV 18 LTX BL 12 - VERIFIED SPECIFICATIONS:**  - **Plunge Depth**: 50mm (Source: [1][2][3]) - **Power**: 18V (Source: [1][2][3]) - Note: The motor power in watts is not explicitly stated in t...
+
+================================================================================
+VERIFICATION COMPLETE - 16 routers verified
+================================================================================
+
+✓ JSON saved to specification_verification_20251025_115920.json
+✓ Markdown saved to specification_verification_20251025_115920.md
+
+================================================================================
+VERIFICATION SUMMARY
+================================================================================
+✓ DeWalt DW625EK: VERIFIED (7 sources)
+✓ Makita RP2301FCX: VERIFIED (8 sources)
+⚠ Festool OF 1400 EQ-Plus: NEEDS REVIEW
+✓ HiKOKI M12VE: VERIFIED (10 sources)
+✓ Triton TRA001: VERIFIED (9 sources)
+⚠ Trend T7EK: NEEDS REVIEW
+✓ Trend T10EK: VERIFIED (8 sources)
+✓ Trend T11EK: VERIFIED (10 sources)
+✓ Trend T12EK: VERIFIED (9 sources)
+⚠ Erbauer ERB380ROU: NEEDS REVIEW
+✓ Triton MOF001: VERIFIED (8 sources)
+✓ Festool OF 2200 EB-Plus: VERIFIED (9 sources)
+⚠ Bosch GOF 1600 CE: NEEDS REVIEW
+⚠ Bosch GOF 2000 CE: NEEDS REVIEW
+✓ Milwaukee M18FR12KIT-0P: VERIFIED (10 sources)
+✓ Metabo OFV 18 LTX BL 12: VERIFIED (6 sources)
+
+Total verifications: 16
